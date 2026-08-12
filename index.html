@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Interativo - Hamburgueria & Bebidas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=100&auto=format&fit=crop" type="image/x-icon">
+</head>
+<body>
+    <div class="theme-toggle-container">
+        <button id="btnLight" class="btn-theme">☀️ Modo Claro</button>
+        <button id="btnDark" class="btn-theme active">🌙 Modo Escuro</button>
+    </div>
+
+    <header class="hero">
+        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=200&auto=format&fit=crop" alt="Hamburgueria 3D" class="logo">
+        <h1>Gire e Escolha seu Burger!</h1>
+        <p>Arraste o cubo para explorar ou navegue pelos nossos cardápios abaixo!</p>
+    </header>
+
+    <main class="catalogo">
+        <div class="cards-grid">
+            <div class="card-360-container" id="burgerCard">
+                <div class="card-content">
+                    <div class="cube-scene">
+                        <div class="cube rotating" id="cube">
+                            <div class="cube-face front">
+                                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&auto=format&fit=crop" alt="Burger Clássico">
+                                <div class="face-overlay"><span>O Clássico</span></div>
+                            </div>
+                            <div class="cube-face right">
+                                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&auto=format&fit=crop" alt="Cheddar Bacon Bomb">
+                                <div class="face-overlay"><span>Bacon Bomb</span></div>
+                            </div>
+                            <div class="cube-face back">
+                                <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?w=400&auto=format&fit=crop" alt="Veggie Incrível">
+                                <div class="face-overlay"><span>Veggie Incrível</span></div>
+                            </div>
+                            <div class="cube-face left">
+                                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&auto=format&fit=crop" alt="O Exterminador">
+                                <div class="face-overlay"><span>O Exterminador</span></div>
+                            </div>
+                            <div class="cube-face top">
+                                <div class="brand-face">
+                                    <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=150&auto=format&fit=crop" alt="Logo" class="Tigre">
+                                    <p>Hamburgueria 3D</p>
+                                </div>
+                            </div>
+                            <div class="cube-face bottom">
+                                <div class="promo-face">
+                                    <p>Peça a Batata e Refri por + R$ 15</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="hint-360">Clique no cubo para ir ao menu ou arraste para girar ↔</span>
+                    <span class="tag premium">Gire o Destino</span>
+                    <h3>Seu Próximo Vício 3D</h3>
+                    <p>Faça um print, poste e marque a gente para um brinde surpresa!</p>
+                    <a href="#menu-completo" class="btn-order">Ver Menu Completo</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="menu-completo" class="menu-section">
+        <h2>🍔 Hambúrgueres Artesanais</h2>
+        <p class="section-subtitle">Preparados artesanalmente para uma explosão de sabor.</p>
+        
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&auto=format&fit=crop" alt="O Original" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <h3>O Original</h3>
+                        <p class="menu-item-desc">Blend secreto de 160g, queijo prato derretido, alface americana, tomate fresco e maionese artesanal no pão brioche.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 34,90</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500&auto=format&fit=crop" alt="Cheddar Flood" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <h3>Cheddar Flood</h3>
+                        <p class="menu-item-desc">Avalanche de cheddar cremoso especial sobre dois blends de 100g, cebola caramelizada e bacon crocante.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 42,90</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?w=500&auto=format&fit=crop" alt="Diablo Fuego" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <h3>Diablo Fuego</h3>
+                        <p class="menu-item-desc">Blend 160g, queijo monterey jack, geleia de pimenta defumada, picles de jalapeño e nachos crocantes.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 39,90</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&auto=format&fit=crop" alt="Gourmet Brie" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <h3>Gourmet Brie</h3>
+                        <p class="menu-item-desc">Blend nobre de Angus, fatias generosas de queijo Brie derretido, cogumelos no vinho tinto e rúcula fresca.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 49,90</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?w=500&auto=format&fit=crop" alt="Futuro Verde" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <h3>Futuro Verde</h3>
+                        <p class="menu-item-desc">Hambúrguer vegetal artesanal, queijo vegano derretido, maionese de avocado, cebola roxa e alface.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 38,90</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item highlighted">
+                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=500&auto=format&fit=crop" alt="O Exterminador" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <span class="badge-promo">O MAIS PEDIDO</span>
+                        <h3>O Exterminador</h3>
+                        <p class="menu-item-desc">Três blends generosos, triplo bacon crocante, cheddar derretido, ovo com gema mole e onion rings douradas no topo.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 58,90</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500&auto=format&fit=crop" alt="Costela Premium" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <h3>Costela Premium</h3>
+                        <p class="menu-item-desc">Hambúrguer de costela bovina, queijo coalho tostado, couve crispy crocante e maionese de alho negro.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 46,00</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=500&auto=format&fit=crop" alt="Smoky BBQ Bacon" class="menu-item-img">
+                <div class="menu-item-info">
+                    <div>
+                        <h3>Smoky BBQ Bacon</h3>
+                        <p class="menu-item-desc">Blend 160g, queijo prato, bacon caramelizado no mel, cebola crispy e molho barbecue artesanal.</p>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price">R$ 41,90</span>
+                        <button class="btn-add">Quero Este</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-refrigerantes" class="menu-section">
+        <h2>🥤 Refrigerantes</h2>
+        <p class="section-subtitle">Escolha sua bebida bem gelada para acompanhar seu lanche!</p>
+        
+        <div class="menu-grid">
+            <div class="menu-item drink-card">
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=500&auto=format&fit=crop" alt="Coca-Cola" class="menu-item-img">
+                <div class="menu-item-info">
+                    <h3>Coca-Cola</h3>
+                    <p class="menu-item-desc">A bebida clássica e inconfundível. Servida trincando de gelada.</p>
+                    <div class="size-selector">
+                        <label>Tamanho:</label>
+                        <select class="select-size" data-price-1l="8.50" data-price-2l="14.00">
+                            <option value="1L">Pequeno (1L) - R$ 8,50</option>
+                            <option value="2L">Grande (2L) - R$ 14,00</option>
+                        </select>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price price-display">R$ 8,50</span>
+                        <button class="btn-add">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item drink-card">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?w=500&auto=format&fit=crop" alt="Guaraná Antarctica" class="menu-item-img">
+                <div class="menu-item-info">
+                    <h3>Guaraná Antarctica</h3>
+                    <p class="menu-item-desc">O autêntico sabor do guaraná brasileiro, super refrescante.</p>
+                    <div class="size-selector">
+                        <label>Tamanho:</label>
+                        <select class="select-size" data-price-1l="7.50" data-price-2l="12.50">
+                            <option value="1L">Pequeno (1L) - R$ 7,50</option>
+                            <option value="2L">Grande (2L) - R$ 12,50</option>
+                        </select>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price price-display">R$ 7,50</span>
+                        <button class="btn-add">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item drink-card">
+                <img src="https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=500&auto=format&fit=crop" alt="Fanta Laranja" class="menu-item-img">
+                <div class="menu-item-info">
+                    <h3>Fanta Laranja</h3>
+                    <p class="menu-item-desc">O sabor vibrante e intenso de laranja com gás na medida certa.</p>
+                    <div class="size-selector">
+                        <label>Tamanho:</label>
+                        <select class="select-size" data-price-1l="7.00" data-price-2l="11.50">
+                            <option value="1L">Pequeno (1L) - R$ 7,00</option>
+                            <option value="2L">Grande (2L) - R$ 11,50</option>
+                        </select>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price price-display">R$ 7,00</span>
+                        <button class="btn-add">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item drink-card">
+                <img src="https://images.unsplash.com/photo-1624517452488-04869289c4ca?w=500&auto=format&fit=crop" alt="Sprite" class="menu-item-img">
+                <div class="menu-item-info">
+                    <h3>Sprite</h3>
+                    <p class="menu-item-desc">A combinação perfeita entre limão e refrescância intensas.</p>
+                    <div class="size-selector">
+                        <label>Tamanho:</label>
+                        <select class="select-size" data-price-1l="7.00" data-price-2l="11.50">
+                            <option value="1L">Pequeno (1L) - R$ 7,00</option>
+                            <option value="2L">Grande (2L) - R$ 11,50</option>
+                        </select>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price price-display">R$ 7,00</span>
+                        <button class="btn-add">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item drink-card">
+                <img src="https://images.unsplash.com/photo-1553456558-aff63285bdd1?w=500&auto=format&fit=crop" alt="Pepsi" class="menu-item-img">
+                <div class="menu-item-info">
+                    <h3>Pepsi</h3>
+                    <p class="menu-item-desc">O sabor marcante de cola com um toque cítrico inconfundível.</p>
+                    <div class="size-selector">
+                        <label>Tamanho:</label>
+                        <select class="select-size" data-price-1l="7.50" data-price-2l="12.00">
+                            <option value="1L">Pequeno (1L) - R$ 7,50</option>
+                            <option value="2L">Grande (2L) - R$ 12,00</option>
+                        </select>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price price-display">R$ 7,50</span>
+                        <button class="btn-add">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item drink-card">
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=500&auto=format&fit=crop" alt="Kuat Guaraná" class="menu-item-img">
+                <div class="menu-item-info">
+                    <h3>Kuat Guaraná</h3>
+                    <p class="menu-item-desc">Sabor leve e suave do fruto do guaraná para todas as horas.</p>
+                    <div class="size-selector">
+                        <label>Tamanho:</label>
+                        <select class="select-size" data-price-1l="6.50" data-price-2l="10.50">
+                            <option value="1L">Pequeno (1L) - R$ 6,50</option>
+                            <option value="2L">Grande (2L) - R$ 10,50</option>
+                        </select>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price price-display">R$ 6,50</span>
+                        <button class="btn-add">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item drink-card">
+                <img src="https://images.unsplash.com/photo-1527960471264-932f39eb5846?w=500&auto=format&fit=crop" alt="Dolly Guaraná" class="menu-item-img">
+                <div class="menu-item-info">
+                    <h3>Dolly Guaraná</h3>
+                    <p class="menu-item-desc">O sabor tradicional da família, o Dollynho que todo mundo ama.</p>
+                    <div class="size-selector">
+                        <label>Tamanho:</label>
+                        <select class="select-size" data-price-1l="5.50" data-price-2l="9.00">
+                            <option value="1L">Pequeno (1L) - R$ 5,50</option>
+                            <option value="2L">Grande (2L) - R$ 9,00</option>
+                        </select>
+                    </div>
+                    <div class="menu-item-footer">
+                        <span class="price price-display">R$ 5,50</span>
+                        <button class="btn-add">Adicionar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 - Hamburgueria - O melhor Burger 3D e Bebidas da cidade.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
